@@ -1,1 +1,1 @@
-module.exports = { content: ['./index.html', './src/**/*.{jsx,tsx}'], plugins: [require('tailwindcss-animate')] };
+module.exports = { content: ['./index.html', './App.tsx', './src/**/*.{jsx,tsx}'], plugins: [require('tailwindcss-animate')] };
